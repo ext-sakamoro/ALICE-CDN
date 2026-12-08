@@ -5,6 +5,7 @@ All notable changes to ALICE-CDN will be documented in this file.
 ## [Unreleased]
 
 ### Security
+- serde_json を 1.0.154 から 1.0.157 へ (RUSTSEC-2026-0649 / RUSTSEC-2026-0650、Cargo.lock 1 個、他の依存は動かしていない)
 - 依存: lock の alice-crypto を main 3158366 (0.7.1) に上げ、curve25519-dalek 4.1.3 (RUSTSEC-2026-0620) を 5.1.0 にした (x25519-dalek 3.0.0) lock のみの変更
 
 ### Fixed
